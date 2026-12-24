@@ -1,25 +1,16 @@
-# 🎬 Netflix Content Dashboard — Power BI
+# Netflix Titles Power BI Project
 
-A comprehensive Power BI dashboard analyzing Netflix's content library.
+Power BI project (`.pbip`) exploring catalog trends across the public Netflix titles dataset (`netflix_titles.csv`), completed as a summer internship task.
 
-## 📊 Visuals Included
-- KPI Cards — Total Titles, Movies, TV Shows, Countries
-- Content Type Donut Chart
-- Content Added Per Year Bar Chart
-- Ratings Distribution
-- Top Countries by Content
-- Monthly Heatmap
-- Project Info Card
+## Contents
 
-## 📁 Dataset
-- Source: netflix_titles.csv
-- 8,809 titles across 750+ countries
-- Data range: 2008 — 2021
+- `netflix dashboard.pbip` — Power BI project file (kept with its original filename so internal `.pbip` references remain valid).
+- `netflix_titles.csv` — Dataset used for the report.
 
-## 🛠 Tools Used
-- Power BI Desktop
-- DAX Measures
-- HTML Content Visual by Daniel Marsh-Patrick
+## How to Open
 
-## 👤 Author
-**Dhruv Sakhare**
+Open `netflix dashboard.pbip` in **Power BI Desktop** (with Power BI Project support enabled). Update the local data source path inside Power BI if prompted after cloning.
+
+## Note
+
+This is a small exploratory reporting exercise retained as supporting context.
